@@ -230,10 +230,190 @@ a { color: inherit; }
 .facts dt { color: var(--gold); font-size: .875rem; }
 .facts dd { margin: .15rem 0 0; }
 
-.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5rem 3rem; }
-.skill-group h3 { margin-bottom: 1rem; }
-.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
-.chips li { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: .25rem .85rem; font-size: .9rem; }
+
+/* ---------- Skills ---------- */
+
+
+/* ==========================================
+   PREMIUM SKILLS SECTION
+========================================== */
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
+  align-items: stretch;
+}
+
+/* Individual skill cards */
+.skill-group {
+  position: relative;
+  min-width: 0;
+  padding: 1.6rem;
+  background: linear-gradient(
+    145deg,
+    var(--surface),
+    rgba(198, 161, 91, 0.035)
+  );
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Subtle gold highlight */
+.skill-group::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 1.6rem;
+  width: 45px;
+  height: 2px;
+  background: var(--gold);
+  opacity: 0.8;
+}
+
+/* Hover effect */
+.skill-group:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+}
+
+/* Category heading */
+.skill-group h3 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+
+  min-height: 3.2rem;
+  margin: 0 0 1.35rem;
+
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+/* Category icon - works when using Lucide icons */
+.skill-group h3 svg {
+  flex-shrink: 0;
+  width: 21px;
+  height: 21px;
+  color: var(--gold);
+  stroke-width: 1.8;
+}
+
+/* Skill tags container */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Individual skill tags */
+.chips li {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.48rem 0.85rem;
+
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+
+  font-size: 0.84rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--text);
+
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* Skill tag hover */
+.chips li:hover {
+  color: var(--gold);
+  background: rgba(198, 161, 91, 0.09);
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+  .skills {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+  }
+
+  .skill-group {
+    padding: 1.4rem;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+  .skills {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .skill-group {
+    padding: 1.3rem;
+    border-radius: 13px;
+  }
+
+  .skill-group h3 {
+    min-height: auto;
+    margin-bottom: 1.1rem;
+    font-size: 1.05rem;
+  }
+
+  .chips {
+    gap: 0.55rem;
+  }
+
+  .chips li {
+    padding: 0.42rem 0.75rem;
+    font-size: 0.82rem;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .skill-group,
+  .chips li {
+    transition: none;
+  }
+
+  .skill-group:hover,
+  .chips li:hover {
+    transform: none;
+  }
+}
+
 
 .timeline__item { display: grid; grid-template-columns: 14rem 1fr; gap: 2rem; }
 .timeline__meta { display: grid; gap: .25rem; align-content: start; color: var(--muted); font-size: .95rem; }

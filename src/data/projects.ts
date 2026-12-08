@@ -43,7 +43,58 @@ export const projects: Project[] = [
     architectureImage: '',
     screenshots: [],
 
-    github: '', // Add your GitHub repository URL
+    github: 'https://github.com/Yashaswini28528/AI-Incident-Investigation-Assistant', 
     demo: 'https://incident-frontend-cu3w.onrender.com',
+  },
+
+  {
+    id: 'ai-enterprise-assistant',
+    title: 'AI Enterprise Assistant',
+    status: 'Completed',
+
+    summary:
+      'Finding information across multiple company documents can be time-consuming. This AI-powered assistant makes enterprise knowledge accessible through natural language conversations.',
+
+    problem:
+      'Organizations store large amounts of information in PDFs, Word documents, and internal knowledge files. Employees often struggle to locate relevant information quickly, while traditional keyword-based searches may fail to understand the actual context of their questions.',
+
+    description:
+      'Developed a full-stack AI-powered enterprise knowledge assistant using Retrieval-Augmented Generation (RAG). The application processes uploaded documents, generates 384-dimensional embeddings using ONNX Runtime, and combines semantic and keyword-based retrieval using Reciprocal Rank Fusion (RRF) and Maximal Marginal Relevance (MMR) to generate context-aware answers with source citations.',
+
+    tech: [
+      'Python',
+      'FastAPI',
+      'React',
+      'Vite',
+      'PostgreSQL',
+      'SQLAlchemy',
+      'Groq API',
+      'ONNX Runtime',
+      'Hugging Face Transformers',
+      'all-MiniLM-L6-v2',
+      'RAG',
+      'Docker',
+      'Neon',
+      'Render',
+    ],
+
+    features: [
+      'Supports PDF, DOCX, and TXT document uploads',
+      'Extracts, chunks, and indexes document content',
+      'Generates 384-dimensional embeddings using ONNX Runtime',
+      'Implements semantic and keyword-based hybrid retrieval',
+      'Uses Reciprocal Rank Fusion (RRF) and Maximal Marginal Relevance (MMR)',
+      'Generates context-aware AI responses with source citations',
+      'Implements JWT authentication and role-based access control',
+      'Maintains conversation history and document management',
+      'Integrates calculation and structured database query tools',
+    ],
+
+    architecture: [],
+    architectureImage: '',
+    screenshots: [],
+
+    github: 'https://github.com/Yashaswini28528/AI-Enterprise-Assistant',
+    demo: 'https://ai-enterprise-assistant-2.onrender.com',
   },
 ]

@@ -98,50 +98,58 @@ export const projects: Project[] = [
     demo: 'https://ai-enterprise-assistant-2.onrender.com',
   },
 
-  {
-    id: 'mmdm-benchmark',
-    title: 'MMDM – Research Benchmark Implementation',
-    status: 'Completed',
+ 
+{
+  id: 'mmdm-benchmark',
+  title: 'MMDM – Massive Multitask Decision Making Benchmark',
+  status: 'Completed',
 
-    summary:
-      'How can language models make reliable decisions when presented with large numbers of choices? This project explores the MMDM research benchmark through an independent implementation of its evaluation workflow.',
+  summary:
+    'An independent implementation of the MMDM benchmark, a research-driven framework for evaluating how effectively language models make structured decisions across diverse tasks, complex contexts, and large candidate spaces.',
 
-    problem:
-      'Evaluating language models on decision-making tasks becomes challenging when questions contain many candidate options. Traditional evaluation approaches may exceed model context limits, making it difficult to evaluate large choice sets consistently.',
+  problem:
+    'Traditional language model evaluations often focus on knowledge-based question answering and simple multiple-choice tasks. However, real-world decision-making requires models to interpret context, evaluate interdependent options, follow constraints, and make reliable single-select or multi-select decisions. MMDM addresses this evaluation challenge through a benchmark containing 5,448 questions across 16 task categories.',
 
-    description:
-      'Implemented an independent version of the MMDM research benchmark workflow based on the research paper. The implementation includes dataset preparation, native and hierarchical grouped-choice evaluation, prediction validation, scoring metrics, and automated tests. Validated the evaluation pipeline using a uniform prediction baseline across 5,448 dataset records.',
+  description:
+    'Studied the MMDM research paper, Measuring Massive Multitask Decision Making, and independently implemented its benchmark evaluation workflow. The implementation covers dataset preparation and validation, native multiple-choice evaluation, hierarchical grouped-choice evaluation for large candidate sets, prediction validation, and scoring metrics. Developed deterministic grouping and ranking logic while preserving the complete candidate catalog and ensuring reference answers are not exposed during prediction. Validated the pipeline using a uniform prediction baseline across all 5,448 dataset records and added 27 automated tests. This project focuses on implementing the benchmark workflow rather than reproducing all experiments conducted in the original paper.',
 
-    tech: [
-      'Python',
-      'MMDM Research Benchmark',
-      'LLM Evaluation',
-      'Hierarchical Grouped-Choice Evaluation',
-      'Dataset Preprocessing',
-      'Prediction Validation',
-      'Evaluation Metrics',
-      'Pytest',
-      'JSONL',
-      'Git',
-      'GitHub',
-    ],
+  tech: [
+    'Python',
+    'Large Language Model Evaluation',
+    'Benchmark Implementation',
+    'Dataset Preprocessing',
+    'Multiple-Choice Evaluation',
+    'Hierarchical Grouped-Choice Evaluation',
+    'Prediction Validation',
+    'Evaluation Metrics',
+    'Pytest',
+    'JSONL',
+    'Git',
+    'GitHub',
+  ],
 
-    features: [
-      'Prepared and validated a dataset containing 5,448 records across 16 categories',
-      'Implemented native choice evaluation and hierarchical grouped-choice evaluation',
-      'Designed deterministic grouping and ranking for large candidate sets',
-      'Ensured gold labels are not exposed to the model during prediction',
-      'Implemented evaluation metrics including SB-F for supported native multiple-choice tasks',
-      'Validated prediction and scoring workflows using a uniform baseline',
-      'Added automated tests covering grouped-choice evaluation and scoring logic',
-      'Documented evaluation limitations and distinctions between native and grouped probability metrics',
-    ],
+  features: [
+    'Studied the original MMDM research methodology and independently implemented its evaluation workflow',
+    'Prepared and validated a dataset containing 5,448 questions across 16 task categories',
+    'Implemented native multiple-choice evaluation',
+    'Developed hierarchical grouped-choice evaluation to handle large candidate spaces',
+    'Implemented deterministic candidate grouping and ranking without dropping options from the catalog',
+    'Prevented reference answers (gold labels) from being exposed during model prediction',
+    'Implemented evaluation metrics, including SB-F for supported native hard multiple-choice tasks',
+    'Validated prediction and scoring workflows using a uniform prediction baseline across the dataset',
+    'Created 27 automated tests covering grouping, prediction validation, and scoring logic',
+    'Documented evaluation constraints and differences between native and grouped-choice probability metrics',
+  ],
 
-    architecture: [],
-    architectureImage: '',
-    screenshots: [],
+  architecture: [],
+  architectureImage: '',
+  screenshots: [],
 
-    github: 'https://github.com/Yashaswini28528/mmdm',
-    demo: '',
-  },
+  researchPaper: 'MMDM: Measuring Massive Multitask Decision Making',
+  researchPaperUrl: 'https://paperswithcode.co/paper/2611.14309',
+
+  github: 'https://github.com/Yashaswini28528/mmdm',
+  demo: '',
+},
+
 ]

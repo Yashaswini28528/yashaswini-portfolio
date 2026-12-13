@@ -1,3 +1,4 @@
+
 export type ProjectStatus = 'Completed' | 'In Progress' | 'Coming Soon'
 
 export interface Project {
@@ -11,12 +12,16 @@ export interface Project {
   features: string[]
   /** Ordered pipeline shown as the architecture diagram. Leave empty to hide. */
   architecture?: string[]
-  /** Optional architecture image, path relative to src/assets (e.g. 'projects/my-app/architecture.png'). */
+  /** Optional architecture image, path relative to src/assets. */
   architectureImage?: string
   /** Screenshot paths relative to src/assets. */
   screenshots?: string[]
   github?: string
   demo?: string
+  /** Original research paper title, when applicable. */
+  researchPaper?: string
+  /** URL of the original research paper. */
+  researchPaperUrl?: string
 }
 
 export interface ExperienceItem {

@@ -34,7 +34,7 @@ export default function Projects() {
                 ))}
               </ul>
 
-              {(p.demo || p.github) && (
+              {(p.demo || p.github || p.researchPaperUrl) && (
                 <div className="actions">
                   {p.demo && (
                     <a
@@ -57,6 +57,18 @@ export default function Projects() {
                     >
                       <GithubIcon width={16} height={16} />
                       GitHub
+                    </a>
+                  )}
+
+                  {p.researchPaper && p.researchPaperUrl && (
+                    <a
+                      className="btn"
+                      href={p.researchPaperUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <ExternalLink size={16} />
+                      Research Paper
                     </a>
                   )}
                 </div>

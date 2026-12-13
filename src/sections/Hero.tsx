@@ -16,7 +16,7 @@ export default function Hero() {
           <h1>{site.firstName}</h1>
 
           <p className="hero__title">
-            Software Engineer | Applied AI & Product Engineering
+            Software Developer | AI Engineer
           </p>
 
           <p className="hero__intro">
@@ -28,7 +28,7 @@ export default function Hero() {
           </p>
 
           <p className="hero__focus">
-            Focused on AI Engineering & Forward Deployed Engineering.
+            Focused on AI Engineering · AI Evaluation · AI Systems Security 
           </p>
 
           <div className="actions">

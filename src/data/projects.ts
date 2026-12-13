@@ -43,7 +43,7 @@ export const projects: Project[] = [
     architectureImage: '',
     screenshots: [],
 
-    github: 'https://github.com/Yashaswini28528/AI-Incident-Investigation-Assistant', 
+    github: 'https://github.com/Yashaswini28528/AI-Incident-Investigation-Assistant',
     demo: 'https://incident-frontend-cu3w.onrender.com',
   },
 
@@ -96,5 +96,52 @@ export const projects: Project[] = [
 
     github: 'https://github.com/Yashaswini28528/AI-Enterprise-Assistant',
     demo: 'https://ai-enterprise-assistant-2.onrender.com',
+  },
+
+  {
+    id: 'mmdm-benchmark',
+    title: 'MMDM – Research Benchmark Implementation',
+    status: 'Completed',
+
+    summary:
+      'How can language models make reliable decisions when presented with large numbers of choices? This project explores the MMDM research benchmark through an independent implementation of its evaluation workflow.',
+
+    problem:
+      'Evaluating language models on decision-making tasks becomes challenging when questions contain many candidate options. Traditional evaluation approaches may exceed model context limits, making it difficult to evaluate large choice sets consistently.',
+
+    description:
+      'Implemented an independent version of the MMDM research benchmark workflow based on the research paper. The implementation includes dataset preparation, native and hierarchical grouped-choice evaluation, prediction validation, scoring metrics, and automated tests. Validated the evaluation pipeline using a uniform prediction baseline across 5,448 dataset records.',
+
+    tech: [
+      'Python',
+      'MMDM Research Benchmark',
+      'LLM Evaluation',
+      'Hierarchical Grouped-Choice Evaluation',
+      'Dataset Preprocessing',
+      'Prediction Validation',
+      'Evaluation Metrics',
+      'Pytest',
+      'JSONL',
+      'Git',
+      'GitHub',
+    ],
+
+    features: [
+      'Prepared and validated a dataset containing 5,448 records across 16 categories',
+      'Implemented native choice evaluation and hierarchical grouped-choice evaluation',
+      'Designed deterministic grouping and ranking for large candidate sets',
+      'Ensured gold labels are not exposed to the model during prediction',
+      'Implemented evaluation metrics including SB-F for supported native multiple-choice tasks',
+      'Validated prediction and scoring workflows using a uniform baseline',
+      'Added automated tests covering grouped-choice evaluation and scoring logic',
+      'Documented evaluation limitations and distinctions between native and grouped probability metrics',
+    ],
+
+    architecture: [],
+    architectureImage: '',
+    screenshots: [],
+
+    github: 'https://github.com/Yashaswini28528/mmdm',
+    demo: '',
   },
 ]
